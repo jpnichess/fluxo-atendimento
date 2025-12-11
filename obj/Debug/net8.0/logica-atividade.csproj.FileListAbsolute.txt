@@ -1,0 +1,14 @@
+C:\Users\309400624\Documents\poo-logica\logica-atividade\bin\Debug\net8.0\logica-atividade.exe
+C:\Users\309400624\Documents\poo-logica\logica-atividade\bin\Debug\net8.0\logica-atividade.deps.json
+C:\Users\309400624\Documents\poo-logica\logica-atividade\bin\Debug\net8.0\logica-atividade.runtimeconfig.json
+C:\Users\309400624\Documents\poo-logica\logica-atividade\bin\Debug\net8.0\logica-atividade.dll
+C:\Users\309400624\Documents\poo-logica\logica-atividade\bin\Debug\net8.0\logica-atividade.pdb
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.AssemblyInfoInputs.cache
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.AssemblyInfo.cs
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.csproj.CoreCompileInputs.cache
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.dll
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\refint\logica-atividade.dll
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.pdb
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.genruntimeconfig.cache
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\ref\logica-atividade.dll
