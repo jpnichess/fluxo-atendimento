@@ -13,7 +13,6 @@ public class Layout
 
     public void Clean()
     {   
-        Thread.Sleep(500);   
         Console.Clear();    
     }
 
@@ -21,4 +20,5 @@ public class Layout
     {
         
     }
+
 }

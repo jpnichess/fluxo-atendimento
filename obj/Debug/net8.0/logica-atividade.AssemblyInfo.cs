@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("logica-atividade")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8518db76028f3c6d0779d5ad232edea26bc5d829")]
 [assembly: System.Reflection.AssemblyProductAttribute("logica-atividade")]
 [assembly: System.Reflection.AssemblyTitleAttribute("logica-atividade")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

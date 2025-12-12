@@ -12,3 +12,4 @@ C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\refint
 C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.pdb
 C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.genruntimeconfig.cache
 C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\ref\logica-atividade.dll
+C:\Users\309400624\Documents\poo-logica\logica-atividade\obj\Debug\net8.0\logica-atividade.sourcelink.json

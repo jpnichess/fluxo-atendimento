@@ -1,12 +1,13 @@
 namespace cursos;
 using perfis;
 using layout;
-
+using System;
+using System.Collections.Generic;
+using System.Linq;
 
 public class Cursos
 {
     Layout layout = new Layout();
-    Perfil perfil = new Perfil();
 
     public int Realista { get; set; }
     public int Investigativa { get; set; }
@@ -14,6 +15,7 @@ public class Cursos
     public int Social { get; set; }
     public int Empreendedor { get; set; }
     public int Convencional { get; set; }
+    public List<Perfil>? PerfisOrdem { get; set; }
 
     public int PerguntasRealista()
     {
@@ -199,6 +201,7 @@ public class Cursos
         Empreendedor += Respostas(Empreendedor, opcao);
         layout.Clean();
 
+
         /******************************************************************************/
 
         Cabecalho();
@@ -285,50 +288,107 @@ public class Cursos
         PerguntaConvencional();
         PerguntasInvestigativa();
         PerguntasSocial();
+    }
 
-        Console.WriteLine($"Pontuação Realista: {Realista}.");    
-        Console.WriteLine($"Pontuação Artístico: {Artistico}.");    
-        Console.WriteLine($"Pontuação Empreendedor: {Empreendedor}.");    
-        Console.WriteLine($"Pontuação Convencional: {Convencional}.");    
-        Console.WriteLine($"Pontuação Investigativa: {Investigativa}.");    
-        Console.WriteLine($"Pontuação Social: {Social}.");
-        Console.WriteLine($"Pontuação Investigativa: {Investigativa}.\n");    
-        
-        Console.WriteLine("[Digite qualquer tecla para continuar...]");
-        Console.ReadKey();
-        layout.Clean();
-
-
-
-        if(Realista >= Artistico && Realista >= Empreendedor && Realista >= Convencional && Realista >= Investigativa && Realista >= Social)
+    public void ListaOrdem()
+    {
+        var perfis = new List<Perfil>
         {
-            perfil.ResultadoRealista();
-        }
-        
-        if(Artistico >= Realista && Artistico >= Empreendedor && Artistico >= Convencional && Artistico >= Investigativa && Artistico >= Social)
+            new Perfil("Realista", Realista),
+            new Perfil("Artístico", Artistico),
+            new Perfil("Empreendedor", Empreendedor),
+            new Perfil("Convencional", Convencional),
+            new Perfil("Investigativa", Investigativa),
+            new Perfil("Social", Social)
+        };
+
+        foreach (var p in perfis)
         {
-            perfil.ResultadoArtistico();
+            layout.Clean();
         }
 
-        if(Empreendedor >= Realista && Empreendedor >= Artistico && Empreendedor >= Convencional && Empreendedor >= Investigativa && Empreendedor >= Social) 
+        Console.WriteLine("==== ORDENADA ====");
+
+        PerfisOrdem = perfis.OrderByDescending(p => p.Pontos).ThenBy(p => p.NomePersona).ToList();
+
+        foreach (var p in PerfisOrdem)
         {
-            perfil.ResultadoEmpreendedor();
+            Console.WriteLine(p);
+        }
+    }
+
+    public Perfil Resposta()
+    {
+        Perfil respostaFinal = PerfisOrdem[0];
+        CalcularPerfil();
+        return respostaFinal;
+    }
+
+    public void CalcularPerfil()
+    {
+        Perfil user = Resposta();
+        if (user.NomePersona == "Realista")
+        {
+            ResultadoRealista();
         }
 
-        if(Convencional >= Empreendedor)
+        if (user.NomePersona == "Investigativo")
         {
-            perfil.ResultadoConvencional();
+            ResultadoInvestigativo();
         }
 
-        if(Investigativa >= 16)
+        if (user.NomePersona == "Artistico")
         {
-            perfil.ResultadoInvestigativo();
+            ResultadoArtistico();
         }
 
-        if(Social >= 16)
+        if (user.NomePersona == "Social")
         {
-            perfil.ResultadoSocial();
+            ResultadoSocial();
         }
-        
+
+        if (user.NomePersona == "Empreendedor")
+        {
+            ResultadoEmpreendedor();
+        }
+        if (user.NomePersona == "Convencional")
+        {
+            ResultadoConvencional();
+        }
+    }
+    public void ResultadoRealista()
+    {
+        Console.WriteLine("Você tem o perfil realista!");
+        Console.WriteLine("Cursos que combinam com você são: Mecânica, Automação, Usinagem, Eletricidade, Plastico e Costura");
+    }
+
+    public void ResultadoInvestigativo()
+    {
+        Console.WriteLine("Você tem o perfil investigativo!");
+        Console.WriteLine("Cursos que combinam com você são: Tecnologia da Informação, Eletroeletrônica, Manutenção e Plastico.");
+    }
+
+    public void ResultadoArtistico()
+    {
+        Console.WriteLine("Você tem o perfil artístico!");
+        Console.WriteLine("Cursos que combinam com você são: Design de Produto, Impressão 3D, Comunicação Visual, Costura.");
+    }
+
+    public void ResultadoSocial()
+    {
+        Console.WriteLine("Você tem o perfil social!");
+        Console.WriteLine("Curos que combinam com você são: Segurança do Trabalho, Educação e Saúde Ocupacional.");
+    }
+
+    public void ResultadoEmpreendedor()
+    {
+        Console.WriteLine("Você tem o perfil empreendedor!");
+        Console.WriteLine("Curos que combinam com você são: Gestão, Vendas Técnicas e Logística");
+    }
+
+    public void ResultadoConvencional()
+    {
+        Console.WriteLine("Você tem o perfil investigativo!");
+        Console.WriteLine("Curos que combinam com você são: Administração, Controle de Qualidade e Planejamento");
     }
 }   
